@@ -1,0 +1,477 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		196E150463E9B0F8E6433E40 /* MenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6ABC2D19654CEDC1120D5CD /* MenuBarView.swift */; };
+		25D54854619F143A8AF2B68F /* BujoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75DC2CEAE3280EACC2CE63B9 /* BujoApp.swift */; };
+		29BC74E6AE5E8634CA06415F /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37663EA38E7E43C802F6E8B2 /* DashboardView.swift */; };
+		2AA3CF577FD98C277C5B629D /* Themes.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7ECB0EECECD676EAD854155 /* Themes.swift */; };
+		33D022A378BB3B4E5A573C29 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 221E7EFD03252CEA1D816C4A /* AppState.swift */; };
+		4D5D81496F501CF1CC4F63EF /* Cards.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0BBDEB9B7AE5E26CE7D5449 /* Cards.swift */; };
+		4D79BBA5F1DC05CE885413C3 /* ThemeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92C15B67E4A25E7F4AF1CEA9 /* ThemeService.swift */; };
+		58A25A51703F01199B37795E /* DatabaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C58AD8DAE3DFF058AF795C3 /* DatabaseManager.swift */; };
+		89CC1DF00B566E7957BCE11C /* GRDB in Frameworks */ = {isa = PBXBuildFile; productRef = F8146D61967D13B0A730D5D3 /* GRDB */; };
+		8ABF1B7F2D4893F4EC2B6E1B /* V1Migration.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE66253131E432448AB7D118 /* V1Migration.swift */; };
+		920A27C7D391F6E6B8CB874F /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25F7937C54435E6FCCB58319 /* SettingsView.swift */; };
+		971736711CD1A36728E10CE0 /* DateUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = B445F616940BAA6CADD6A8B5 /* DateUtils.swift */; };
+		CCD9805AF80514F6592BD98D /* KeyboardShortcuts in Frameworks */ = {isa = PBXBuildFile; productRef = 2F52288309BCD8CD8CBC896C /* KeyboardShortcuts */; };
+		DC96EC25815007BD717AE535 /* WidgetContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81F2846DC5382E988307B5E2 /* WidgetContainer.swift */; };
+		F1C0BA087365539E9D3F8B37 /* Typography.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDFBB323364EEF805CEE3CCE /* Typography.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		04EBA4B6A8A170710805870C /* Bujo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Bujo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		221E7EFD03252CEA1D816C4A /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		25F7937C54435E6FCCB58319 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		2C58AD8DAE3DFF058AF795C3 /* DatabaseManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DatabaseManager.swift; sourceTree = "<group>"; };
+		37663EA38E7E43C802F6E8B2 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		62F8E3A279B60F39AFAC6C8D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		75DC2CEAE3280EACC2CE63B9 /* BujoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BujoApp.swift; sourceTree = "<group>"; };
+		81F2846DC5382E988307B5E2 /* WidgetContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetContainer.swift; sourceTree = "<group>"; };
+		92C15B67E4A25E7F4AF1CEA9 /* ThemeService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeService.swift; sourceTree = "<group>"; };
+		B0BBDEB9B7AE5E26CE7D5449 /* Cards.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Cards.swift; sourceTree = "<group>"; };
+		B445F616940BAA6CADD6A8B5 /* DateUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateUtils.swift; sourceTree = "<group>"; };
+		CE42BDED13068668CFAF582B /* Bujo.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Bujo.entitlements; sourceTree = "<group>"; };
+		D7ECB0EECECD676EAD854155 /* Themes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Themes.swift; sourceTree = "<group>"; };
+		F6ABC2D19654CEDC1120D5CD /* MenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarView.swift; sourceTree = "<group>"; };
+		FDFBB323364EEF805CEE3CCE /* Typography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Typography.swift; sourceTree = "<group>"; };
+		FE66253131E432448AB7D118 /* V1Migration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = V1Migration.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D54C28FA3D6CC7B6CFD54D3E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				89CC1DF00B566E7957BCE11C /* GRDB in Frameworks */,
+				CCD9805AF80514F6592BD98D /* KeyboardShortcuts in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		248FF75D43BC0107C8302677 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				92C15B67E4A25E7F4AF1CEA9 /* ThemeService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		31C0A9EC359BFD8D7472D160 /* State */ = {
+			isa = PBXGroup;
+			children = (
+				221E7EFD03252CEA1D816C4A /* AppState.swift */,
+			);
+			path = State;
+			sourceTree = "<group>";
+		};
+		3912A83C75A91A131A9F42C4 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				CE6CC7B719067C0765EC485E /* Database */,
+				248FF75D43BC0107C8302677 /* Services */,
+				31C0A9EC359BFD8D7472D160 /* State */,
+				EDF811107DBE1B5F7F6D65B7 /* Utilities */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		3E2AA5DB7387E32B3BCE8E6E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				04EBA4B6A8A170710805870C /* Bujo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4C0DFF27F94800A7C614B376 /* Widgets */ = {
+			isa = PBXGroup;
+			children = (
+				81F2846DC5382E988307B5E2 /* WidgetContainer.swift */,
+			);
+			path = Widgets;
+			sourceTree = "<group>";
+		};
+		51E59C660B9407840C9370EC = {
+			isa = PBXGroup;
+			children = (
+				DEA58F94A26D7BB1A102B6A6 /* Bujo */,
+				3E2AA5DB7387E32B3BCE8E6E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6DF5929CB09C8407B2508EE3 /* Migrations */ = {
+			isa = PBXGroup;
+			children = (
+				FE66253131E432448AB7D118 /* V1Migration.swift */,
+			);
+			path = Migrations;
+			sourceTree = "<group>";
+		};
+		7E4BFA20A3544A2263072864 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				B0BBDEB9B7AE5E26CE7D5449 /* Cards.swift */,
+				D7ECB0EECECD676EAD854155 /* Themes.swift */,
+				FDFBB323364EEF805CEE3CCE /* Typography.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		87680ECA64E547FE5EA9F5EA /* MainApp */ = {
+			isa = PBXGroup;
+			children = (
+				37663EA38E7E43C802F6E8B2 /* DashboardView.swift */,
+				F6ABC2D19654CEDC1120D5CD /* MenuBarView.swift */,
+				25F7937C54435E6FCCB58319 /* SettingsView.swift */,
+			);
+			path = MainApp;
+			sourceTree = "<group>";
+		};
+		CE6CC7B719067C0765EC485E /* Database */ = {
+			isa = PBXGroup;
+			children = (
+				2C58AD8DAE3DFF058AF795C3 /* DatabaseManager.swift */,
+				6DF5929CB09C8407B2508EE3 /* Migrations */,
+			);
+			path = Database;
+			sourceTree = "<group>";
+		};
+		DEA58F94A26D7BB1A102B6A6 /* Bujo */ = {
+			isa = PBXGroup;
+			children = (
+				CE42BDED13068668CFAF582B /* Bujo.entitlements */,
+				75DC2CEAE3280EACC2CE63B9 /* BujoApp.swift */,
+				62F8E3A279B60F39AFAC6C8D /* Info.plist */,
+				3912A83C75A91A131A9F42C4 /* Core */,
+				7E4BFA20A3544A2263072864 /* DesignSystem */,
+				87680ECA64E547FE5EA9F5EA /* MainApp */,
+				4C0DFF27F94800A7C614B376 /* Widgets */,
+			);
+			path = Bujo;
+			sourceTree = "<group>";
+		};
+		EDF811107DBE1B5F7F6D65B7 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				B445F616940BAA6CADD6A8B5 /* DateUtils.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		24451F2379E3972B2BB6226E /* Bujo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D0EB00A1CD364F0502DDEEC7 /* Build configuration list for PBXNativeTarget "Bujo" */;
+			buildPhases = (
+				62A08EF92763D3DC2C0B1230 /* Sources */,
+				D54C28FA3D6CC7B6CFD54D3E /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Bujo;
+			packageProductDependencies = (
+				F8146D61967D13B0A730D5D3 /* GRDB */,
+				2F52288309BCD8CD8CBC896C /* KeyboardShortcuts */,
+			);
+			productName = Bujo;
+			productReference = 04EBA4B6A8A170710805870C /* Bujo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9575A9BA43CE4DDD9D02F2CB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					24451F2379E3972B2BB6226E = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = AB4CDF84782742981209D614 /* Build configuration list for PBXProject "Bujo" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 51E59C660B9407840C9370EC;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				9B703DD2CA6AE15769F12C7B /* XCRemoteSwiftPackageReference "GRDB.swift" */,
+				63A97BA6018A8BE92699063A /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3E2AA5DB7387E32B3BCE8E6E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				24451F2379E3972B2BB6226E /* Bujo */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		62A08EF92763D3DC2C0B1230 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				33D022A378BB3B4E5A573C29 /* AppState.swift in Sources */,
+				25D54854619F143A8AF2B68F /* BujoApp.swift in Sources */,
+				4D5D81496F501CF1CC4F63EF /* Cards.swift in Sources */,
+				29BC74E6AE5E8634CA06415F /* DashboardView.swift in Sources */,
+				58A25A51703F01199B37795E /* DatabaseManager.swift in Sources */,
+				971736711CD1A36728E10CE0 /* DateUtils.swift in Sources */,
+				196E150463E9B0F8E6433E40 /* MenuBarView.swift in Sources */,
+				920A27C7D391F6E6B8CB874F /* SettingsView.swift in Sources */,
+				4D79BBA5F1DC05CE885413C3 /* ThemeService.swift in Sources */,
+				2AA3CF577FD98C277C5B629D /* Themes.swift in Sources */,
+				F1C0BA087365539E9D3F8B37 /* Typography.swift in Sources */,
+				8ABF1B7F2D4893F4EC2B6E1B /* V1Migration.swift in Sources */,
+				DC96EC25815007BD717AE535 /* WidgetContainer.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		7611F03696FB577385010A49 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Bujo/Bujo.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				INFOPLIST_FILE = Bujo/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bujo.app;
+				PRODUCT_NAME = Bujo;
+				SDKROOT = macosx;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		B74E0407E67E69C0C106BC3C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Bujo/Bujo.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				INFOPLIST_FILE = Bujo/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bujo.app;
+				PRODUCT_NAME = Bujo;
+				SDKROOT = macosx;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		EC62AAE11D169A337DBED9F8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F0910EEB413A5DC19EF6F720 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AB4CDF84782742981209D614 /* Build configuration list for PBXProject "Bujo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F0910EEB413A5DC19EF6F720 /* Debug */,
+				EC62AAE11D169A337DBED9F8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D0EB00A1CD364F0502DDEEC7 /* Build configuration list for PBXNativeTarget "Bujo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7611F03696FB577385010A49 /* Debug */,
+				B74E0407E67E69C0C106BC3C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		63A97BA6018A8BE92699063A /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/sindresorhus/KeyboardShortcuts.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.0;
+			};
+		};
+		9B703DD2CA6AE15769F12C7B /* XCRemoteSwiftPackageReference "GRDB.swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/groue/GRDB.swift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		2F52288309BCD8CD8CBC896C /* KeyboardShortcuts */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 63A97BA6018A8BE92699063A /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */;
+			productName = KeyboardShortcuts;
+		};
+		F8146D61967D13B0A730D5D3 /* GRDB */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9B703DD2CA6AE15769F12C7B /* XCRemoteSwiftPackageReference "GRDB.swift" */;
+			productName = GRDB;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 9575A9BA43CE4DDD9D02F2CB /* Project object */;
+}
