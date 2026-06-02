@@ -3,7 +3,7 @@ import SwiftUI
 // MARK: - WidgetSize
 
 /// Three canonical display sizes every Bujo widget must support.
-public enum WidgetSize: String, CaseIterable {
+public enum WidgetSize: String, CaseIterable, Codable {
     /// Compact card — desktop pinned or hero strip.
     case compact    = "compact"
     /// Expanded card — main dashboard grid.

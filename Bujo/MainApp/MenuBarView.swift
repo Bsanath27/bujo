@@ -12,6 +12,15 @@ struct MenuBarView: View {
         VStack(alignment: .leading, spacing: 0) {
             header
             BujoDivider()
+            
+            // New Pomodoro UI
+            HStack {
+                Spacer()
+                PomodoroMenuBarView()
+                Spacer()
+            }
+            
+            BujoDivider()
             quickStats
             BujoDivider()
             actions

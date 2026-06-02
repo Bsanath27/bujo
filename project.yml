@@ -24,6 +24,8 @@ targets:
       - path: Bujo
         excludes:
           - "Resources/**"
+      - path: BujoWidgets/SharedWidgetData.swift
+      - path: BujoWidgets/PomodoroIntents.swift
     resources:
       - path: Bujo/Resources
         optional: true
@@ -45,6 +47,7 @@ targets:
         product: GRDB
       - package: KeyboardShortcuts
         product: KeyboardShortcuts
+      - target: BujoWidgets
     info:
       path: Bujo/Info.plist
       properties:
@@ -57,3 +60,25 @@ targets:
         NSHumanReadableCopyright: "Copyright © 2026 Bujo"
         NSSupportsAutomaticGraphicsSwitching: true
         ATSApplicationFontsPath: Fonts
+
+  BujoWidgets:
+    type: app-extension
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: BujoWidgets
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.bujo.app.widgets
+        INFOPLIST_FILE: BujoWidgets/Info.plist
+        CODE_SIGN_ENTITLEMENTS: BujoWidgets/BujoWidgets.entitlements
+        CODE_SIGN_IDENTITY: "-"
+        CODE_SIGN_STYLE: Manual
+        MACOSX_DEPLOYMENT_TARGET: "14.0"
+        GENERATE_INFOPLIST_FILE: NO
+        SKIP_INSTALL: YES
+        SWIFT_VERSION: "5.9"
+        ENABLE_HARDENED_RUNTIME: NO
+        DEVELOPMENT_TEAM: ""
+        SWIFT_STRICT_CONCURRENCY: minimal
+

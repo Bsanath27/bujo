@@ -40,10 +40,18 @@ struct BujoApp: App {
 /// "b." monogram in JetBrains Mono — fills when Pomodoro is running (Phase 2+).
 private struct MenuBarIconLabel: View {
     @ObservedObject var appState: AppState
+    @ObservedObject var pomodoroManager = PomodoroManager.shared
 
     var body: some View {
-        Text("b.")
-            .font(.system(size: 14, weight: .medium, design: .monospaced))
+        HStack(spacing: 4) {
+            Text("b.")
+                .font(.system(size: 14, weight: .medium, design: .monospaced))
+            
+            if pomodoroManager.isRunning {
+                Text(pomodoroManager.timeRemainingString)
+                    .font(.system(size: 12, weight: .regular, design: .monospaced))
+            }
+        }
     }
 }
 

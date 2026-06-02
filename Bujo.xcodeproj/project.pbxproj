@@ -7,38 +7,112 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		040BA0CC773ADB71B0CFF28A /* PomodoroIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = B607826D2DC3AC8A30F461BA /* PomodoroIntents.swift */; };
+		089C54AA7F5CFB1C675C4EBF /* V2Migration.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9DD5C1ABEFA5053D124D127 /* V2Migration.swift */; };
 		196E150463E9B0F8E6433E40 /* MenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6ABC2D19654CEDC1120D5CD /* MenuBarView.swift */; };
+		1D453EF009600805F0EED5A1 /* ReadingQueueWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5926E23ED183153F18A1DA9B /* ReadingQueueWidget.swift */; };
 		25D54854619F143A8AF2B68F /* BujoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75DC2CEAE3280EACC2CE63B9 /* BujoApp.swift */; };
 		29BC74E6AE5E8634CA06415F /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37663EA38E7E43C802F6E8B2 /* DashboardView.swift */; };
 		2AA3CF577FD98C277C5B629D /* Themes.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7ECB0EECECD676EAD854155 /* Themes.swift */; };
 		33D022A378BB3B4E5A573C29 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 221E7EFD03252CEA1D816C4A /* AppState.swift */; };
 		4D5D81496F501CF1CC4F63EF /* Cards.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0BBDEB9B7AE5E26CE7D5449 /* Cards.swift */; };
 		4D79BBA5F1DC05CE885413C3 /* ThemeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92C15B67E4A25E7F4AF1CEA9 /* ThemeService.swift */; };
+		4E768C457C5F5175E057F0CD /* PomodoroTimerWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA58B99A0B17C8DCAF654017 /* PomodoroTimerWidget.swift */; };
+		53F5C31671D01B8E8400869B /* InboxMonitorWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDAC9F16BE90C9C2AA212B8C /* InboxMonitorWidget.swift */; };
 		58A25A51703F01199B37795E /* DatabaseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C58AD8DAE3DFF058AF795C3 /* DatabaseManager.swift */; };
+		59C903FC379541AAD4AAC2CD /* WidgetDataExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DA9848ED356B5048342F47B /* WidgetDataExporter.swift */; };
+		5B16779B3DDCD1ECC2916728 /* HotkeyService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F05CD326C38E734EF4DEBEFC /* HotkeyService.swift */; };
+		63E702094098C77B2B0A3A3B /* PomodoroMenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1412E82199F6878266A1EC56 /* PomodoroMenuBarView.swift */; };
+		76CCFD498453A1B3BF92D47D /* BujoWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 0C7124BDFF720DF8777FD708 /* BujoWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		781227A5138A2EAC81B2722F /* SharedWidgetData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84691FD7961D1272B2F394FA /* SharedWidgetData.swift */; };
 		89CC1DF00B566E7957BCE11C /* GRDB in Frameworks */ = {isa = PBXBuildFile; productRef = F8146D61967D13B0A730D5D3 /* GRDB */; };
 		8ABF1B7F2D4893F4EC2B6E1B /* V1Migration.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE66253131E432448AB7D118 /* V1Migration.swift */; };
+		8BB02898603AF4982BAAD8F7 /* AutomationStatusWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C6E43B31AF362AEA81AD730 /* AutomationStatusWidget.swift */; };
+		8F92155DAD35AD87069CB796 /* StreakCounterWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50A859DB6982D86D3CE0E32C /* StreakCounterWidget.swift */; };
+		8FC2EF6EC4DBBA0E6F34D42D /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22042BFE22EEB3665B89DCE4 /* NotificationService.swift */; };
 		920A27C7D391F6E6B8CB874F /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25F7937C54435E6FCCB58319 /* SettingsView.swift */; };
 		971736711CD1A36728E10CE0 /* DateUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = B445F616940BAA6CADD6A8B5 /* DateUtils.swift */; };
+		999204EAB9EFBDA6874CB4C2 /* BujoWidgetProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3CB733ED580B0589268BB4A /* BujoWidgetProvider.swift */; };
+		A9E7AD09AC50CA2633724A70 /* GermanyTrackerWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = D89EE5077C76AEF9E3804A73 /* GermanyTrackerWidget.swift */; };
+		B56F7A3349EEEC59E5AAC2F9 /* PomodoroTimerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F80877B8346FEE05A829584 /* PomodoroTimerViewModel.swift */; };
+		B6D771A5E4596F13AA159CAB /* OCRProcessorWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D94234E826150CB6D823BE7 /* OCRProcessorWidget.swift */; };
+		B835FDC8DF04C95E0D98666B /* PomodoroIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = B607826D2DC3AC8A30F461BA /* PomodoroIntents.swift */; };
+		C078B457A049C7B360A84196 /* PomodoroSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A2731A11B6A945651A19C95 /* PomodoroSession.swift */; };
+		C3EEA34C404A5EE45522443F /* ObsidianPulseWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 883D84A7D424430494AE9BA8 /* ObsidianPulseWidget.swift */; };
 		CCD9805AF80514F6592BD98D /* KeyboardShortcuts in Frameworks */ = {isa = PBXBuildFile; productRef = 2F52288309BCD8CD8CBC896C /* KeyboardShortcuts */; };
 		DC96EC25815007BD717AE535 /* WidgetContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81F2846DC5382E988307B5E2 /* WidgetContainer.swift */; };
+		E2F4BC6611DFBE6C7B418DB4 /* SharedWidgetData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84691FD7961D1272B2F394FA /* SharedWidgetData.swift */; };
+		E3E2C6D97DA500B62AD5D376 /* PomodoroManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60F6342C90500C3E0F093F46 /* PomodoroManager.swift */; };
+		E61E3A8F36CAD3A4BE479FA4 /* BujoWidgetViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C7B587637B04AB26EDDAF37 /* BujoWidgetViews.swift */; };
+		E8E036AF2F99A9662CFB951F /* HabitRingsWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C3CEB6CC5A7CEF3BB2041A /* HabitRingsWidget.swift */; };
+		EEF4162F43C0EE7B47867470 /* BujoWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8BA8DADCE2F54C4F768394E /* BujoWidgetBundle.swift */; };
 		F1C0BA087365539E9D3F8B37 /* Typography.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDFBB323364EEF805CEE3CCE /* Typography.swift */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		D7ED69CFB0003A957DDC8DEB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9575A9BA43CE4DDD9D02F2CB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 068F9AC243EE131B99F9F205;
+			remoteInfo = BujoWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		ECD9B31DD30817C9DC6EB607 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				76CCFD498453A1B3BF92D47D /* BujoWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		04EBA4B6A8A170710805870C /* Bujo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Bujo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0C7124BDFF720DF8777FD708 /* BujoWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = BujoWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		1412E82199F6878266A1EC56 /* PomodoroMenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PomodoroMenuBarView.swift; sourceTree = "<group>"; };
+		1A2731A11B6A945651A19C95 /* PomodoroSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PomodoroSession.swift; sourceTree = "<group>"; };
+		22042BFE22EEB3665B89DCE4 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
 		221E7EFD03252CEA1D816C4A /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
 		25F7937C54435E6FCCB58319 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		2C58AD8DAE3DFF058AF795C3 /* DatabaseManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DatabaseManager.swift; sourceTree = "<group>"; };
+		2DA9848ED356B5048342F47B /* WidgetDataExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetDataExporter.swift; sourceTree = "<group>"; };
 		37663EA38E7E43C802F6E8B2 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		50A859DB6982D86D3CE0E32C /* StreakCounterWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreakCounterWidget.swift; sourceTree = "<group>"; };
+		5926E23ED183153F18A1DA9B /* ReadingQueueWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadingQueueWidget.swift; sourceTree = "<group>"; };
+		60F6342C90500C3E0F093F46 /* PomodoroManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PomodoroManager.swift; sourceTree = "<group>"; };
 		62F8E3A279B60F39AFAC6C8D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		75DC2CEAE3280EACC2CE63B9 /* BujoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BujoApp.swift; sourceTree = "<group>"; };
+		7C7B587637B04AB26EDDAF37 /* BujoWidgetViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BujoWidgetViews.swift; sourceTree = "<group>"; };
 		81F2846DC5382E988307B5E2 /* WidgetContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetContainer.swift; sourceTree = "<group>"; };
+		84691FD7961D1272B2F394FA /* SharedWidgetData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedWidgetData.swift; sourceTree = "<group>"; };
+		883D84A7D424430494AE9BA8 /* ObsidianPulseWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObsidianPulseWidget.swift; sourceTree = "<group>"; };
+		8C6E43B31AF362AEA81AD730 /* AutomationStatusWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AutomationStatusWidget.swift; sourceTree = "<group>"; };
+		8F80877B8346FEE05A829584 /* PomodoroTimerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PomodoroTimerViewModel.swift; sourceTree = "<group>"; };
 		92C15B67E4A25E7F4AF1CEA9 /* ThemeService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeService.swift; sourceTree = "<group>"; };
+		9D94234E826150CB6D823BE7 /* OCRProcessorWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRProcessorWidget.swift; sourceTree = "<group>"; };
 		B0BBDEB9B7AE5E26CE7D5449 /* Cards.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Cards.swift; sourceTree = "<group>"; };
 		B445F616940BAA6CADD6A8B5 /* DateUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateUtils.swift; sourceTree = "<group>"; };
+		B5C3CEB6CC5A7CEF3BB2041A /* HabitRingsWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitRingsWidget.swift; sourceTree = "<group>"; };
+		B607826D2DC3AC8A30F461BA /* PomodoroIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PomodoroIntents.swift; sourceTree = "<group>"; };
+		CA58B99A0B17C8DCAF654017 /* PomodoroTimerWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PomodoroTimerWidget.swift; sourceTree = "<group>"; };
+		CDF6FED0DFD75EB3CD0087D8 /* BujoWidgets.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = BujoWidgets.entitlements; sourceTree = "<group>"; };
 		CE42BDED13068668CFAF582B /* Bujo.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Bujo.entitlements; sourceTree = "<group>"; };
+		D025032BD852AAEF40B27068 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		D7ECB0EECECD676EAD854155 /* Themes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Themes.swift; sourceTree = "<group>"; };
+		D89EE5077C76AEF9E3804A73 /* GermanyTrackerWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GermanyTrackerWidget.swift; sourceTree = "<group>"; };
+		D8BA8DADCE2F54C4F768394E /* BujoWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BujoWidgetBundle.swift; sourceTree = "<group>"; };
+		F05CD326C38E734EF4DEBEFC /* HotkeyService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotkeyService.swift; sourceTree = "<group>"; };
+		F3CB733ED580B0589268BB4A /* BujoWidgetProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BujoWidgetProvider.swift; sourceTree = "<group>"; };
 		F6ABC2D19654CEDC1120D5CD /* MenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarView.swift; sourceTree = "<group>"; };
+		F9DD5C1ABEFA5053D124D127 /* V2Migration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = V2Migration.swift; sourceTree = "<group>"; };
+		FDAC9F16BE90C9C2AA212B8C /* InboxMonitorWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InboxMonitorWidget.swift; sourceTree = "<group>"; };
 		FDFBB323364EEF805CEE3CCE /* Typography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Typography.swift; sourceTree = "<group>"; };
 		FE66253131E432448AB7D118 /* V1Migration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = V1Migration.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -59,7 +133,10 @@
 		248FF75D43BC0107C8302677 /* Services */ = {
 			isa = PBXGroup;
 			children = (
+				F05CD326C38E734EF4DEBEFC /* HotkeyService.swift */,
+				22042BFE22EEB3665B89DCE4 /* NotificationService.swift */,
 				92C15B67E4A25E7F4AF1CEA9 /* ThemeService.swift */,
+				2DA9848ED356B5048342F47B /* WidgetDataExporter.swift */,
 			);
 			path = Services;
 			sourceTree = "<group>";
@@ -68,17 +145,27 @@
 			isa = PBXGroup;
 			children = (
 				221E7EFD03252CEA1D816C4A /* AppState.swift */,
+				60F6342C90500C3E0F093F46 /* PomodoroManager.swift */,
 			);
 			path = State;
+			sourceTree = "<group>";
+		};
+		36BD3038AB81A38E4DA6449F /* Pomodoro */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Pomodoro;
 			sourceTree = "<group>";
 		};
 		3912A83C75A91A131A9F42C4 /* Core */ = {
 			isa = PBXGroup;
 			children = (
 				CE6CC7B719067C0765EC485E /* Database */,
+				602FCBF358BB6C3690C0B67A /* Models */,
 				248FF75D43BC0107C8302677 /* Services */,
 				31C0A9EC359BFD8D7472D160 /* State */,
 				EDF811107DBE1B5F7F6D65B7 /* Utilities */,
+				9EB317682A5A3C8E96AF8F49 /* ViewModels */,
 			);
 			path = Core;
 			sourceTree = "<group>";
@@ -87,14 +174,24 @@
 			isa = PBXGroup;
 			children = (
 				04EBA4B6A8A170710805870C /* Bujo.app */,
+				0C7124BDFF720DF8777FD708 /* BujoWidgets.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		40BEEF0515199C1354B67165 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				E0BCB24A6303B13FBBD7D17E /* MenuBar */,
+			);
+			path = UI;
 			sourceTree = "<group>";
 		};
 		4C0DFF27F94800A7C614B376 /* Widgets */ = {
 			isa = PBXGroup;
 			children = (
 				81F2846DC5382E988307B5E2 /* WidgetContainer.swift */,
+				36BD3038AB81A38E4DA6449F /* Pomodoro */,
 			);
 			path = Widgets;
 			sourceTree = "<group>";
@@ -103,14 +200,40 @@
 			isa = PBXGroup;
 			children = (
 				DEA58F94A26D7BB1A102B6A6 /* Bujo */,
+				925DB41F11436566802AB1EA /* BujoWidgets */,
 				3E2AA5DB7387E32B3BCE8E6E /* Products */,
 			);
+			sourceTree = "<group>";
+		};
+		602FCBF358BB6C3690C0B67A /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				1A2731A11B6A945651A19C95 /* PomodoroSession.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		670F9E6EC850EA723753381D /* Widgets */ = {
+			isa = PBXGroup;
+			children = (
+				8C6E43B31AF362AEA81AD730 /* AutomationStatusWidget.swift */,
+				D89EE5077C76AEF9E3804A73 /* GermanyTrackerWidget.swift */,
+				B5C3CEB6CC5A7CEF3BB2041A /* HabitRingsWidget.swift */,
+				FDAC9F16BE90C9C2AA212B8C /* InboxMonitorWidget.swift */,
+				883D84A7D424430494AE9BA8 /* ObsidianPulseWidget.swift */,
+				9D94234E826150CB6D823BE7 /* OCRProcessorWidget.swift */,
+				CA58B99A0B17C8DCAF654017 /* PomodoroTimerWidget.swift */,
+				5926E23ED183153F18A1DA9B /* ReadingQueueWidget.swift */,
+				50A859DB6982D86D3CE0E32C /* StreakCounterWidget.swift */,
+			);
+			path = Widgets;
 			sourceTree = "<group>";
 		};
 		6DF5929CB09C8407B2508EE3 /* Migrations */ = {
 			isa = PBXGroup;
 			children = (
 				FE66253131E432448AB7D118 /* V1Migration.swift */,
+				F9DD5C1ABEFA5053D124D127 /* V2Migration.swift */,
 			);
 			path = Migrations;
 			sourceTree = "<group>";
@@ -135,6 +258,29 @@
 			path = MainApp;
 			sourceTree = "<group>";
 		};
+		925DB41F11436566802AB1EA /* BujoWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				D8BA8DADCE2F54C4F768394E /* BujoWidgetBundle.swift */,
+				F3CB733ED580B0589268BB4A /* BujoWidgetProvider.swift */,
+				CDF6FED0DFD75EB3CD0087D8 /* BujoWidgets.entitlements */,
+				7C7B587637B04AB26EDDAF37 /* BujoWidgetViews.swift */,
+				D025032BD852AAEF40B27068 /* Info.plist */,
+				B607826D2DC3AC8A30F461BA /* PomodoroIntents.swift */,
+				84691FD7961D1272B2F394FA /* SharedWidgetData.swift */,
+				670F9E6EC850EA723753381D /* Widgets */,
+			);
+			path = BujoWidgets;
+			sourceTree = "<group>";
+		};
+		9EB317682A5A3C8E96AF8F49 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				8F80877B8346FEE05A829584 /* PomodoroTimerViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
 		CE6CC7B719067C0765EC485E /* Database */ = {
 			isa = PBXGroup;
 			children = (
@@ -153,9 +299,18 @@
 				3912A83C75A91A131A9F42C4 /* Core */,
 				7E4BFA20A3544A2263072864 /* DesignSystem */,
 				87680ECA64E547FE5EA9F5EA /* MainApp */,
+				40BEEF0515199C1354B67165 /* UI */,
 				4C0DFF27F94800A7C614B376 /* Widgets */,
 			);
 			path = Bujo;
+			sourceTree = "<group>";
+		};
+		E0BCB24A6303B13FBBD7D17E /* MenuBar */ = {
+			isa = PBXGroup;
+			children = (
+				1412E82199F6878266A1EC56 /* PomodoroMenuBarView.swift */,
+			);
+			path = MenuBar;
 			sourceTree = "<group>";
 		};
 		EDF811107DBE1B5F7F6D65B7 /* Utilities */ = {
@@ -169,16 +324,35 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		068F9AC243EE131B99F9F205 /* BujoWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 62CE80EAEEB1FCA4A7D6CFDD /* Build configuration list for PBXNativeTarget "BujoWidgets" */;
+			buildPhases = (
+				F40DBE85EF836CED41971CBE /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BujoWidgets;
+			packageProductDependencies = (
+			);
+			productName = BujoWidgets;
+			productReference = 0C7124BDFF720DF8777FD708 /* BujoWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 		24451F2379E3972B2BB6226E /* Bujo */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = D0EB00A1CD364F0502DDEEC7 /* Build configuration list for PBXNativeTarget "Bujo" */;
 			buildPhases = (
 				62A08EF92763D3DC2C0B1230 /* Sources */,
 				D54C28FA3D6CC7B6CFD54D3E /* Frameworks */,
+				ECD9B31DD30817C9DC6EB607 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				D5F5F67E41B066C0DDD2C8AB /* PBXTargetDependency */,
 			);
 			name = Bujo;
 			packageProductDependencies = (
@@ -198,6 +372,10 @@
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 1600;
 				TargetAttributes = {
+					068F9AC243EE131B99F9F205 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
 					24451F2379E3972B2BB6226E = {
 						DevelopmentTeam = "";
 						ProvisioningStyle = Manual;
@@ -223,6 +401,7 @@
 			projectRoot = "";
 			targets = (
 				24451F2379E3972B2BB6226E /* Bujo */,
+				068F9AC243EE131B99F9F205 /* BujoWidgets */,
 			);
 		};
 /* End PBXProject section */
@@ -238,19 +417,83 @@
 				29BC74E6AE5E8634CA06415F /* DashboardView.swift in Sources */,
 				58A25A51703F01199B37795E /* DatabaseManager.swift in Sources */,
 				971736711CD1A36728E10CE0 /* DateUtils.swift in Sources */,
+				5B16779B3DDCD1ECC2916728 /* HotkeyService.swift in Sources */,
 				196E150463E9B0F8E6433E40 /* MenuBarView.swift in Sources */,
+				8FC2EF6EC4DBBA0E6F34D42D /* NotificationService.swift in Sources */,
+				040BA0CC773ADB71B0CFF28A /* PomodoroIntents.swift in Sources */,
+				E3E2C6D97DA500B62AD5D376 /* PomodoroManager.swift in Sources */,
+				63E702094098C77B2B0A3A3B /* PomodoroMenuBarView.swift in Sources */,
+				C078B457A049C7B360A84196 /* PomodoroSession.swift in Sources */,
+				B56F7A3349EEEC59E5AAC2F9 /* PomodoroTimerViewModel.swift in Sources */,
 				920A27C7D391F6E6B8CB874F /* SettingsView.swift in Sources */,
+				781227A5138A2EAC81B2722F /* SharedWidgetData.swift in Sources */,
 				4D79BBA5F1DC05CE885413C3 /* ThemeService.swift in Sources */,
 				2AA3CF577FD98C277C5B629D /* Themes.swift in Sources */,
 				F1C0BA087365539E9D3F8B37 /* Typography.swift in Sources */,
 				8ABF1B7F2D4893F4EC2B6E1B /* V1Migration.swift in Sources */,
+				089C54AA7F5CFB1C675C4EBF /* V2Migration.swift in Sources */,
 				DC96EC25815007BD717AE535 /* WidgetContainer.swift in Sources */,
+				59C903FC379541AAD4AAC2CD /* WidgetDataExporter.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F40DBE85EF836CED41971CBE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8BB02898603AF4982BAAD8F7 /* AutomationStatusWidget.swift in Sources */,
+				EEF4162F43C0EE7B47867470 /* BujoWidgetBundle.swift in Sources */,
+				999204EAB9EFBDA6874CB4C2 /* BujoWidgetProvider.swift in Sources */,
+				E61E3A8F36CAD3A4BE479FA4 /* BujoWidgetViews.swift in Sources */,
+				A9E7AD09AC50CA2633724A70 /* GermanyTrackerWidget.swift in Sources */,
+				E8E036AF2F99A9662CFB951F /* HabitRingsWidget.swift in Sources */,
+				53F5C31671D01B8E8400869B /* InboxMonitorWidget.swift in Sources */,
+				B6D771A5E4596F13AA159CAB /* OCRProcessorWidget.swift in Sources */,
+				C3EEA34C404A5EE45522443F /* ObsidianPulseWidget.swift in Sources */,
+				B835FDC8DF04C95E0D98666B /* PomodoroIntents.swift in Sources */,
+				4E768C457C5F5175E057F0CD /* PomodoroTimerWidget.swift in Sources */,
+				1D453EF009600805F0EED5A1 /* ReadingQueueWidget.swift in Sources */,
+				E2F4BC6611DFBE6C7B418DB4 /* SharedWidgetData.swift in Sources */,
+				8F92155DAD35AD87069CB796 /* StreakCounterWidget.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		D5F5F67E41B066C0DDD2C8AB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 068F9AC243EE131B99F9F205 /* BujoWidgets */;
+			targetProxy = D7ED69CFB0003A957DDC8DEB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		12290595044450AEB26BE41B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = BujoWidgets/BujoWidgets.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BujoWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bujo.app.widgets;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
 		7611F03696FB577385010A49 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -298,6 +541,31 @@
 				SWIFT_VERSION = 5.9;
 			};
 			name = Release;
+		};
+		C495A25EFB02A4EE38BFC2F5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = BujoWidgets/BujoWidgets.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BujoWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.bujo.app.widgets;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
 		};
 		EC62AAE11D169A337DBED9F8 /* Release */ = {
 			isa = XCBuildConfiguration;
@@ -421,6 +689,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		62CE80EAEEB1FCA4A7D6CFDD /* Build configuration list for PBXNativeTarget "BujoWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C495A25EFB02A4EE38BFC2F5 /* Debug */,
+				12290595044450AEB26BE41B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
 		AB4CDF84782742981209D614 /* Build configuration list for PBXProject "Bujo" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (

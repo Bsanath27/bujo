@@ -73,13 +73,17 @@ struct DashboardView: View {
     // MARK: - Widget grid
 
     private var widgetGrid: some View {
-        ScrollView {
+        let visibleWidgets = appState.widgetConfigs
+            .filter { $0.isVisible }
+            .sorted { $0.order < $1.order }
+
+        return ScrollView {
             LazyVGrid(
                 columns: [.init(.flexible()), .init(.flexible()), .init(.flexible())],
                 alignment: .leading,
                 spacing: 16
             ) {
-                ForEach(Self.placeholders, id: \.title) { p in
+                ForEach(visibleWidgets) { p in
                     PlaceholderCard(info: p)
                 }
             }
@@ -100,32 +104,13 @@ struct DashboardView: View {
         .padding(.vertical, 10)
     }
 
-    // MARK: - Placeholder data
-
-    private static let placeholders: [PlaceholderInfo] = [
-        .init(title: "Pomodoro Timer",        icon: "timer",                   phase: "Phase 2"),
-        .init(title: "Habit Rings",           icon: "circle.hexagongrid.fill", phase: "Phase 3"),
-        .init(title: "Streak Counter",        icon: "flame.fill",              phase: "Phase 3"),
-        .init(title: "Germany Tracker",       icon: "building.columns.fill",  phase: "Phase 5"),
-        .init(title: "OCR Processor",         icon: "doc.viewfinder.fill",     phase: "Phase 4"),
-        .init(title: "Automation Status",     icon: "gearshape.2.fill",        phase: "Phase 4"),
-        .init(title: "Inbox Monitor",         icon: "tray.fill",               phase: "Phase 4"),
-        .init(title: "Obsidian Pulse",        icon: "note.text.badge.plus",    phase: "Phase 5"),
-        .init(title: "Reading Queue",         icon: "books.vertical.fill",     phase: "Phase 5"),
-    ]
 }
 
 // MARK: - Placeholder card
 
-private struct PlaceholderInfo {
-    let title: String
-    let icon:  String
-    let phase: String
-}
-
 private struct PlaceholderCard: View {
     @Environment(\.themeTokens) private var theme
-    let info: PlaceholderInfo
+    let info: WidgetConfig
 
     var body: some View {
         BujoCard {
@@ -148,6 +133,17 @@ private struct PlaceholderCard: View {
                     .foregroundStyle(theme.inkFaint)
             }
         }
-        .frame(height: 130)
+        .frame(height: cardHeight)
+    }
+
+    private var cardHeight: CGFloat {
+        switch info.size {
+        case .compact:
+            return 100
+        case .expanded:
+            return 130
+        case .fullscreen:
+            return 180
+        }
     }
 }
